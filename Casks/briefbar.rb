@@ -1,6 +1,6 @@
 cask "briefbar" do
-  version "0.29.1"
-  sha256 "37a5d1b69104277f6a3fbb88f4f5ad104c858602ac3cdd9ab6f9269d163af62c"
+  version "0.30.0"
+  sha256 "0cf89bcd4ffaf2478ba550c31b3b244ebb4ad47324627339625047ef3e4388d9"
 
   url "https://github.com/mnsn/brief-bar/releases/download/v#{version}/BriefBar.zip"
   name "BriefBar"
